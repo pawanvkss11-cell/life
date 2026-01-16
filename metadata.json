@@ -1,0 +1,8 @@
+{
+  "name": "Copy of LifeFlow: Daily Routine & Mindset Tracker",
+  "description": "A comprehensive daily performance and well-being dashboard designed to optimize your routine, track mindset, and manage daily habits with AI-powered insights.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
